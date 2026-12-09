@@ -9,7 +9,7 @@ and backend to UI and shipping.
 | | |
 |---|---|
 | 🎣 **[Idle Fishing Game](https://github.com/nallenalle21/FishingGame-Showcase)** | A mobile idle fishing game I'm building solo in Unity 6 and C#. About 40k lines with 241 unit tests, a layered service architecture, and a Python simulator for balancing the in-game economy. |
-| 💅 **[Luno](https://github.com/nallenalle21/Luno-Showcase)** | A booking marketplace app for beauty freelancers (nail techs, lash and make-up artists and more), built with React Native, TypeScript and Supabase in a team of four. I built the calendar, the booking flow, search and the admin area. |
+| 💅 **[Luno](https://github.com/nallenalle21/Luno-Showcase)** | Co-founder of a booking marketplace app for beauty freelancers (nail techs, lash and make-up artists and more), built with React Native, TypeScript and Supabase in a team of four.|
 | ⚖️ **[idle-balance-sim](https://github.com/nallenalle21/idle-balance-sim)** | Open source: balance an idle game's economy by simulating players. It reads prices from Unity assets, tunes them to progression targets and writes them back. A generalized version of Idle Fishing Game's balancing pipeline, in Python with tests. |
 
 Idle Fishing Game and Luno are headed for the App Store, so their source is private. Their links go to showcase pages.
